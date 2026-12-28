@@ -1,0 +1,8 @@
+{
+  "guid": "7a742254-3da7-40d2-8ec2-3526dd0e1020",
+  "name": "Delete Merge Versions",
+  "description": "Applies a movie delete to its linked file versions in one configured library.",
+  "version": "0.1.0.0",
+  "targetAbi": "12.4.0.0",
+  "status": "Active"
+}
